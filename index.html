@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BANKIST</title>
+    <link href="stylemain.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="mediaquerry.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link href="favicon.png" rel="icon" />
+  </head>
+  <body>
+    <div class="alert">
+      <h2>The web side is best viewed on desktop</h2>
+      <p>Please use laptop or desktop for better experience</p>
+    </div>
+
+    <div class="med">
+      <nav>
+        <p class="welcome">Log in to get started</p>
+        <img src="logo.png" alt="Logo" class="logo" />
+        <form class="login">
+          <input
+            type="text"
+            placeholder="user"
+            class="login__input login__input--user"
+          />
+          <!-- In practice, use type="password" -->
+          <input
+            type="text"
+            placeholder="PIN"
+            maxlength="4"
+            class="login__input login__input--pin"
+          />
+          <button class="login__btn">&rarr;</button>
+        </form>
+      </nav>
+      <main class="app">
+        <div class="balance">
+          <div class="current-balance">
+            <h3 class="welcome"></h3>
+            <p class="balance-p">Current balance</p>
+            <p class="balance-sub">
+              As of <span class="date-m">05/07/2025</span>
+            </p>
+          </div>
+          <div class="display">
+            <p class="top-balance">0000 $</p>
+          </div>
+        </div>
+        <div class="movement">
+          <div class="movement-row">
+            <div class="movement-type movement-type-depoist">2depoist</div>
+            <div class="days">3 DAYS AGO</div>
+            <div class="amount">4000$</div>
+          </div>
+          <div class="movement-row">
+            <div class="movement-type movement-type-withdraw">1WITHDRAW</div>
+            <div class="date">11/05/2005</div>
+            <div class="amount">-4000$</div>
+          </div>
+        </div>
+        <div class="summary">
+          <div class="sum-detail">
+            <p class="label">IN<span class="sum-value in">0000</span></p>
+
+            <p class="label">OUT<span class="sum-value out">000$</span></p>
+
+            <p class="label">
+              INTEREST<span class="sum-value interest">000$</span>
+            </p>
+          </div>
+          <div>
+            <a class="sort" href="#">&darr;sort</a>
+          </div>
+        </div>
+        <div class="transction">
+          <div class="transction-block transfer-money operation">
+            <p class="head">TRANSFER MONEY</p>
+            <form class="transction-form form">
+              <input class="input input-transn" type="text" required />
+              <input class="input input-transp" type="number" required />
+              <button class="transction-butt transction-butt-1">&rarr;</button>
+              <label class="transfer-to">Transfer to</label>
+              <label class="transfer-to">Amount</label>
+            </form>
+          </div>
+          <div class="transction-block request-loan operation">
+            <p class="head">REQUEST LOAN</p>
+            <form class="request-form form-2">
+              <input class="input req-amount" type="number" required />
+              <button class="transction-butt request-butt-1">&rarr;</button>
+              <label class="request-to">Amount</label>
+            </form>
+          </div>
+          <div class="transction-block close-account operation">
+            <p class="head">CLOSE ACCOUNT</p>
+            <form class="transction-form form">
+              <input class="input close-name" type="text" required />
+              <input class="input close-pass" type="password" required />
+              <button class="transction-butt close-Butt">&rarr;</button>
+              <label class="transfer-to">Confirm User</label>
+              <label class="transfer-to">Confirm pin</label>
+            </form>
+          </div>
+        </div>
+        <p class="logout">
+          You will be logout in <span class="logout-time">5:00</span>
+        </p>
+        <footer>
+          <p>MADE BY DEEPAN</p>
+
+          <a
+            class="icon"
+            href="https://www.instagram.com/deepan_s__"
+            target="_blank"
+            ><ion-icon class="social-med" name="logo-instagram"></ion-icon></a
+          ><a
+            class="icon"
+            href="https://www.linkedin.com/in/deepanraj03 "
+            target="_blank"
+            ><ion-icon class="social-med" name="logo-linkedin"></ion-icon
+          ></a>
+        </footer>
+      </main>
+      <script
+        type="module"
+        src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+      ></script>
+      <script
+        nomodule
+        src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+      ></script>
+      <script src="scriptmain.js"></script>
+    </div>
+  </body>
+</html>
