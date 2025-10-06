@@ -273,6 +273,8 @@ closeAccount.addEventListener('click', function (e) {
     );
     accounts.splice(findIndex, 1);
   }
+        Welcome.textContent = 'Log in to get started';
+
   closeName.value = closePass.value = '';
   containerApp.style.opacity = 0;
 });
@@ -293,6 +295,8 @@ transbutt.addEventListener('click', function (e) {
       userTrans !== account.userName
     ) {
       transAccount.movements.push(useramount);
+      transAccount.movementsDate.push(new Date().toISOString());
+
       account.movements.push(-useramount);
       account.movementsDate.push(new Date().toISOString());
       transName.value = transAmount.value = '';
@@ -313,3 +317,4 @@ transbutt.addEventListener('click', function (e) {
 //   const milliC = clock.getMilliseconds();
 //   console.log(`${hourC}:${minC}:${secC}:${milliC}`);
 // }, 1000);
+
